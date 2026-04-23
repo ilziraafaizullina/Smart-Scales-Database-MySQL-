@@ -85,4 +85,4 @@
 
 ## 📎 Материалы
 
-- Подробный отчет: `report.pdf`
+- Подробный отчет c UML-диаграммами находятся на Google диске: https://drive.google.com/drive/folders/1uCQ2XjP5Qnhtxg4VWq1vw39otwlxYqPK?usp=drive_link
